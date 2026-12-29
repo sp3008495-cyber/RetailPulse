@@ -1,0 +1,25 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Private configuration
+.env
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Raw dataset files
+data/raw/
+
+# Temporary files
+*.tmp
+.DS_Store
+
+# Exclude processed datasets
+data/processed/
+
+# Exclude Tableau/Excel data exports
+excel/*.csv
